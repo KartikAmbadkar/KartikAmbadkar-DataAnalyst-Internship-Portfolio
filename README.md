@@ -2,7 +2,7 @@
 
 ApexPlanet Data Analytics Internship: one sales dataset taken from raw data to tested recommendations.
 
-[Live dashboard](https://public.tableau.com/app/profile/kartik.a6697/viz/ApexPlanetDatasetDashboard/Dashboard1) · [Final presentation](ApexPlanet_Final_Presentation.pptx) · [Task 3 video demo](https://www.linkedin.com/feed/update/urn:li:activity:7534635672830160896/) [Live website](https://kartikambadkar.github.io/KartikAmbadkar-DataAnalyst-Internship-Portfolio/) ·
+[Live dashboard](https://public.tableau.com/app/profile/kartik.a6697/viz/ApexPlanetDatasetDashboard/Dashboard1) · [Final presentation](ApexPlanet_Final_Presentation.pptx) · [Task 3 video demo](https://www.linkedin.com/feed/update/urn:li:activity:7534635672830160896/) · [Live website](https://kartikambadkar.github.io/KartikAmbadkar-DataAnalyst-Internship-Portfolio/) 
 
 ![Sales and customer dashboard](assets/Dashboard1.png)
 
