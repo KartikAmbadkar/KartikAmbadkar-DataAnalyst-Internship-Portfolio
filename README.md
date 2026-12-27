@@ -4,7 +4,7 @@ ApexPlanet Data Analytics Internship: one sales dataset taken from raw data to t
 
 [Live dashboard](https://public.tableau.com/app/profile/kartik.a6697/viz/ApexPlanetDatasetDashboard/Dashboard1) · [Final presentation](ApexPlanet_Final_Presentation.pptx) · [Task 3 video demo](https://www.linkedin.com/feed/update/urn:li:activity:7534635672830160896/)
 
-![Sales and customer dashboard](assets/dashboard.png)
+![Sales and customer dashboard](assets/Dashboard1.png)
 
 ## Projects
 | Task | Focus | What I did |
